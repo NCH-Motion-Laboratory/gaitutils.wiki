@@ -6,13 +6,20 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads
 
-If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and install from https://pypi.python.org/pypi/btk/0.3.
+If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and install from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
 
 Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Then open up the git Bash shell, cd to wherever you want to install, and clone the repository by typing
 
-`git clone https://github.com/jjnurminen/gaitutils`
+    git clone https://github.com/jjnurminen/gaitutils
 
-It's also useful to add the gaitutils directory to your Python path. This can be done via the Spyder IDE (Tools/PYTHONPATH manager).
+If you get a connection error, you may need to set an HTTP proxy first. This can be permanently configured for git by typing:
+
+    git config --global http.proxy http://myproxy.org:8080
+    git config --global https.proxy https://myproxy.org:8080
+
+Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
+
+It's also useful to add the gaitutils directory to your Python path. This can be most easily done via the Spyder IDE (Tools/PYTHONPATH manager). After installing Anaconda, you can start Spyder from the Windows menu.
 
 To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
 
