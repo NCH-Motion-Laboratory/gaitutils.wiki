@@ -51,7 +51,7 @@ The first import should create a config file named `.gaitutils.cfg` in your home
 
 ## Plot EMG data
 
-## Automatically mark events in Nexus
+## Processing tools
 
 
 
