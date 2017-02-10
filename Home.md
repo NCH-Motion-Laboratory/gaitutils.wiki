@@ -31,7 +31,7 @@ in which case you don't have to reinstall the package after updates. Then to upd
 
     git pull
 
-in the package directory.
+in the package directory. This will get the latest changes from the GitHub repository.
 
 To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
 
