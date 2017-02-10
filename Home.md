@@ -19,13 +19,26 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
-It's also useful to add the gaitutils directory to your Python path. This can be most easily done via the Spyder IDE (Tools/PYTHONPATH manager). After installing Anaconda, you can start Spyder from the Windows menu.
+After cloning, you could setup the package for use by running
+   
+    python setup.py
+
+in the package directory. However due to the to the package still being frequently updated, it's more convenient to use
+   
+    python setup.py develop
+
+in which case you don't have to reinstall the package after updates. Then to update your local copy, just run
+
+    git pull
+
+in the package directory.
 
 To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
 
 `import gaitutils`
 
-without any error messages.
+The first import should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
+
 
 # Overview
 
