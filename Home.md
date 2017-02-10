@@ -39,17 +39,13 @@ To verify your installation is ok, start up interactive Python (IPython or Spyde
 
 The first import should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
 
+# Configuration
 
 # Overview
 
-The most important classes are `Trial` and `Plotter`. The `Trial` class provides an interface to trial level data and includes methods for gait cycle normalization etc. The `Plotter` object facilitates plotting of gait data via matplotlib.
-
-# Nexus examples
-
-The following examples use the Nexus Python interface. Before starting them, load a processed gait trial in Vicon Nexus (one where recon, label, filter have been run, events marked and Plug-in Gait executed).
+# Examples
 
 ## Extract and model data
-
 
 ## Plot Plug-in Gait variables
 
