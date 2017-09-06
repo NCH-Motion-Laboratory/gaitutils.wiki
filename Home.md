@@ -6,7 +6,11 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads
 
-If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and install from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
+Next, open the Anaconda Prompt (search in Windows menu) and install the configobj package, by typing:
+
+    conda install configobj
+
+If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
 
 Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Then open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd` command) and clone the repository by typing
 
