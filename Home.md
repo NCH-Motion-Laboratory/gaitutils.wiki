@@ -4,9 +4,9 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 # Installation
 
-First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads
+First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads and install. The easy option is to choose 'Add Anaconda to system path' while installing.
 
-Next, open the Anaconda Prompt (search in Windows menu) and install the configobj package, by typing:
+Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and install the configobj package, by typing:
 
     conda install configobj
 
