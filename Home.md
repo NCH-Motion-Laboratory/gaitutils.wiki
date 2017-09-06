@@ -53,10 +53,12 @@ To verify your installation is ok, start up interactive Python (IPython or Spyde
 
 The first import should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
 
-# Configuration
-
 # Overview
 
+The distribution consists of 1) the gaitutils Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `nexus_scripts` directory.
+
+The gaitutils package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell) or alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
+ 
 # Examples
 
 ## Extract and model data
