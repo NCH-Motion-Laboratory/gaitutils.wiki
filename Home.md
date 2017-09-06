@@ -10,6 +10,8 @@ Next, install some additional packages that are not included with Anaconda. Open
 
     conda install configobj
 
+If this does not work, you may need to set an HTTP proxy for conda (TODO: how?)
+
 If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
 
 Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Then open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd` command) and clone the repository by typing
