@@ -4,15 +4,19 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 # Installation
 
-First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads and install. The easy option is to choose 'Add Anaconda to system path' while installing.
+## Python and additional libraries
 
-Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and install the configobj package, by typing:
+First, a Python interpreter is needed. Anaconda is recommended. Due to Nexus/btk compatibility, it's best to get the 32-bit version for Python 2.7. Download from https://www.continuum.io/downloads and install. The easiest option is to choose 'Add Anaconda to system path' while installing.
+
+Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and type:
 
     conda install configobj
 
 If this does not work, you may need to set an HTTP proxy for conda (TODO: how?)
 
 If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
+
+## Version control and package installation
 
 Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Then open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd` command) and clone the repository by typing
 
@@ -24,6 +28,8 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
     git config --global https.proxy https://myproxy.org:8080
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
+
+## Set up and testing
 
 After cloning, you could setup the package for use by running
    
