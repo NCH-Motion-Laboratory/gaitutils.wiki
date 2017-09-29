@@ -60,9 +60,11 @@ By default, Anaconda does not associate the Python interpreter with Python files
 
 # Overview
 
-The distribution consists of 1) the gaitutils Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `nexus_scripts` directory.
+The distribution consists of 1) the `gaitutils` Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `nexus_scripts` directory.
 
-The gaitutils package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell) or alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
+The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell). Alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
+
+There is also a GUI for running various operations (see `nexus_menu.py`)
 
 
 
