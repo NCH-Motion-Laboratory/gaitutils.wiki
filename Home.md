@@ -8,7 +8,7 @@ Gaitutils requires a Python interpreter and some supporting libraries. If you do
 
 ## Python and additional libraries
 
-Anaconda is the recommended Python environment. Either the 32-bit or 64-bit version should work. At the time, only Python 2.7 is supported. Download from https://www.continuum.io/downloads and install. The easiest option is to choose 'Add Anaconda to system path' while installing.
+Anaconda is the recommended Python environment. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported. Download from https://www.continuum.io/downloads and install. The easiest option is to choose 'Add Anaconda to system path' while installing.
 
 Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and type:
 
