@@ -16,7 +16,7 @@ Next, install some additional packages that are not included with Anaconda. Open
 
 If this does not work, you may need to set an HTTP proxy for conda (TODO: how?)
 
-If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3 (the Windows i386 version).
+If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3 (choose either 32- or 64-bit version, according to which Python you installed).
 
 ## Version control and package installation
 
