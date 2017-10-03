@@ -66,9 +66,10 @@ The `gaitutils` package can be used like any other package, i.e. interactively f
 
 There is also a GUI for running various operations (see `nexus_menu.py`)
 
-
-
 ## Menu
+
+Open a shell and type `nexus_menu.py`. You should see a menu like 
+
 
  
 # Examples
