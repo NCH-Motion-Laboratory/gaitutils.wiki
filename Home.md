@@ -51,7 +51,6 @@ To verify your installation is ok, start up interactive Python (IPython or Spyde
 
 `import gaitutils`
 
-The first import should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
 
 ## Windows file associations
 
@@ -64,24 +63,43 @@ The distribution consists of 1) the `gaitutils` Python package and 2) scripts th
 
 The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell). Alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
 
-There is also a GUI for running various operations (see `nexus_menu.py`)
+There is also a GUI for running various operations (see 'Nexus menu' below)
 
-## Menu
+# Customizing for your setup
 
-Open a shell and type `nexus_menu.py`. You should see a menu like 
+The first import of the package (see above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. Settings in this file will override the `default.cfg` which comes with the package. 
 
 
- 
 # Examples
 
-## Extract and model data
+The following examples are designed to run in an IPython shell. Using the Spyder IDE that comes with Anaconda is convenient.
 
 ## Plot Plug-in Gait variables
+
+Plotting the sagittal knee angle from Nexus:
+
+    import gaitutils
+
+    pl = gaitutils.Plotter()
+    pl.open_nexus_trial()
+    pl.layout = [['KneeAnglesX']]
+    pl.plot_trial()
 
 ## Plot EMG data
 
 ## Processing tools
 
+
+
+
+## Nexus menu
+
+Open a shell and type `nexus_menu.py`. You should see a menu resembling the following: 
+
+![](https://user-images.githubusercontent.com/8491321/31129229-9a64cec6-a85c-11e7-8635-d672d10f834d.png)
+
+Various Nexus-related tasks can be performed from the menu.
+ 
 
 
 
