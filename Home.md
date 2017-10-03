@@ -74,8 +74,9 @@ The first import of the package (see above) should create a config file named `.
 
 The following examples are designed to run in an IPython shell. Using the Spyder IDE that comes with Anaconda is convenient.
 
-## Plot Plug-in Gait variables
+## Plot Plug-in Gait variables from Vicon Nexus
 
+For this example, load some data in Nexus. Run at least recon, label and the Plug-in Gait model.
 Plotting the sagittal knee angle from Nexus:
 
     import gaitutils
@@ -84,6 +85,12 @@ Plotting the sagittal knee angle from Nexus:
     pl.open_nexus_trial()
     pl.layout = [['KneeAnglesX']]
     pl.plot_trial()
+
+Result:
+
+https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png
+
+The layout is specified as a list of lists.
 
 ## Plot EMG data
 
