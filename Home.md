@@ -76,7 +76,8 @@ The following examples are designed to run in an IPython shell. Using the Spyder
 
 ## Plot Plug-in Gait variables from Vicon Nexus
 
-For this example, load some data in Nexus. Run at least recon, label and the Plug-in Gait model.
+For this example, load some data in Nexus. Run at least recon, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
+
 Plotting the sagittal knee angle from Nexus:
 
     import gaitutils
