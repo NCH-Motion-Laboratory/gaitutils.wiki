@@ -84,11 +84,11 @@ Plotting the sagittal knee angle from Nexus:
     pl = gaitutils.Plotter()
     pl.open_nexus_trial()
     pl.layout = [['KneeAnglesX']]
-    pl.plot_trial()
+    pl.plot_trial(model_cycles='all')
 
 Result:
 
-https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png
+![](https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png)
 
 The layout is specified as a list of lists.
 
