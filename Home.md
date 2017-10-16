@@ -1,3 +1,5 @@
+NOTE: these docs are seriously work in progress, especially the examples!
+
 # Gaitutils
 
 Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files (requires the btk package). Note that it is still under heavy development.
