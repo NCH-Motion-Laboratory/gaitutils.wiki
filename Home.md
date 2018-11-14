@@ -10,13 +10,17 @@ Gaitutils requires a Python interpreter and some supporting libraries. If you do
 
 ## Python and additional libraries
 
-Anaconda is the recommended Python environment. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported. Download from https://www.continuum.io/downloads and install. The easiest option is to choose 'Add Anaconda to system path' while installing. Installing as a regular user may also make things easier, since then you can install new packages without admin privileges. 
+Anaconda is the recommended Python environment. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, mostly due to btk and Nexus being Python 2 compatible only.
+
+Download from https://www.continuum.io/downloads and install. Installing as a regular user may also make things easier, since then you can install new packages without admin privileges.
 
 Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and type:
 
-    conda install configobj
+    conda install configobj future xlutils
 
-If this does not work, you may need to set an HTTP proxy for conda. See the Anaconda documentation.
+Some dependencies are not available via conda yet and need to be installed via pip. Type:
+
+    pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
 
 If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
 
@@ -32,6 +36,16 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
     git config --global https.proxy https://myproxy.org:8080
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
+
+
+## Making Anaconda work in the git bash shell
+
+By default, Anaconda will not work in git bash, since it does not add itself to system path. Create a file called `.bashrc` in your home directory. Put the following lines there:
+
+    . /c/Anaconda/etc/profile.d/conda.sh
+    conda activate
+
+Change `c/Anaconda/` to your Anaconda install directory. `c` is the drive letter.
 
 ## Set up and testing
 
