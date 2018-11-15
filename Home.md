@@ -116,22 +116,6 @@ The layout is specified as a list of lists.
 
 
 
-## Nexus menu
-
-Open a shell and type `nexus_menu.py`. You should see a menu resembling the following: 
-
-![](https://user-images.githubusercontent.com/8491321/31129229-9a64cec6-a85c-11e7-8635-d672d10f834d.png)
-
-Various Nexus-related tasks can be performed from the menu.
- 
-
-
-
-
-
-
-
-
 
 
 
