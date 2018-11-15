@@ -67,17 +67,11 @@ To verify your installation is ok, start up interactive Python (IPython or Spyde
 
 `import gaitutils`
 
-
-## Windows file associations
-
-By default, Anaconda does not associate the Python interpreter with Python files, so you cannot run them from Windows Explorer. If you want to create Desktop shortcuts for Python scripts, it may be useful to set the association.
-
-
 # Overview
 
-The distribution consists of 1) the `gaitutils` Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `nexus_scripts` directory.
+The distribution consists of 1) the `gaitutils` Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `gaitutils/nexus_scripts` directory.
 
-The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell). Alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
+The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell). They should be in your path after running `setup.py` (runnable from any directory). Alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
 
 There is also a GUI for running various operations (see 'Nexus menu' below)
 
@@ -109,10 +103,9 @@ Result:
 
 The layout is specified as a list of lists.
 
-## Plot EMG data
+## Nexus menu
 
-## Processing tools
-
+GUI for various operations can be launched by running `nexus_menu.py`
 
 
 
