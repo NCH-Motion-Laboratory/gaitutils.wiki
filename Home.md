@@ -6,15 +6,25 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 # Installation
 
-Gaitutils requires a Python interpreter and some supporting libraries. If you don't have Python on your system, it needs to be installed first.
+Gaitutils requires a Python distribution. If you don't have Python on your system, it needs to be installed first.
 
 ## Python and additional libraries
 
-Anaconda is the recommended Python environment. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, mostly due to btk and Nexus being Python 2 compatible only.
+Anaconda is the recommended distribution. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, due to btk and Nexus being Python 2 only.
 
-Download from https://www.continuum.io/downloads and install. Installing as a regular user may also make things easier, since then you can install new packages without admin privileges.
+Download Anaconda from https://www.continuum.io/downloads and install. Installing as a regular user may make things easier, since then you can install new packages without admin privileges.
 
-Next, install some additional packages that are not included with Anaconda. Open the Anaconda Prompt (search in Windows menu) and type:
+It is not necessary (and not recommended) to add Anaconda to system path during installation.
+
+## Configuring conda
+
+Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
+
+Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). Please see a later section on how to use it. If you want to install the packages manually, see the following section.
+
+## Installing required packages manually
+
+If you choose not to use environments, give the following command to install required packages:
 
     conda install configobj future xlutils
 
@@ -24,9 +34,9 @@ Some dependencies are not available via conda yet and need to be installed via p
 
 If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
 
-## Version control and package installation
+## Installing gaitutils via git
 
-Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Then open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd` command) and clone the repository by typing
+Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
 
     git clone https://github.com/jjnurminen/gaitutils
 
@@ -37,15 +47,20 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
+## Creating the conda environment
 
-## Making Anaconda work in the git bash shell
+Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
 
-By default, Anaconda will not work in git bash, since it does not add itself to system path. Create a file called `.bashrc` in your home directory. Put the following lines there:
+    conda create -f environment_py27.yml
 
-    . /c/Anaconda/etc/profile.d/conda.sh
-    conda activate
+## Activating the environment automatically
 
-Change `c/Anaconda/` to your Anaconda install directory. `c` is the drive letter.
+Create a file called `.bashrc` in your home directory. Put the following lines there:
+
+    . /c/Anaconda2/etc/profile.d/conda.sh
+    conda activate uls-py27
+
+These commands will activate the uls-py27 enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
 ## Set up and testing
 
