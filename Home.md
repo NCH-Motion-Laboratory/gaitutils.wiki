@@ -30,7 +30,7 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils_py2
 
-NOTE: the automatically installed gaitutils package in the environment is currently broken - please see Appendix for install via git
+NOTE: the automatically installed gaitutils package in the environment is currently broken. Please install the environment as above and then see Appendix for install via git.
 
 ## Activating the environment automatically - Windows shells
 
