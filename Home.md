@@ -20,19 +20,7 @@ It is not necessary (and not recommended) to add Anaconda to system path during 
 
 Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
 
-Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). Please see a later section on how to use it. If you want to install the packages manually, see the following section.
-
-## Installing required packages manually
-
-If you choose not to use environments, give the following command to install required packages:
-
-    conda install configobj future xlutils
-
-Some dependencies are not available via conda yet and need to be installed via pip. Type:
-
-    pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
-
-If you want to be able to read c3d files directly, you also need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
+Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). Please see a later section on how to use it. If you want to install the packages manually, see the appendix.
 
 ## Installing gaitutils via git
 
@@ -62,6 +50,12 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
 
 These commands will activate the uls-py27 enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
+## Installing btk
+
+If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
+
+Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into 'C:\Anaconda2\envs\uls-py27\Lib\site-packages\btk'
+
 ## Set up and testing
 
 After cloning, you could setup the package for use by running
@@ -90,7 +84,7 @@ The `gaitutils` package can be used like any other package, i.e. interactively f
 
 There is also a GUI for running various operations (see 'Nexus menu' below)
 
-# Customizing for your setup
+# Package configuration
 
 The first import of the package (see above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. Settings in this file will override the `default.cfg` which comes with the package. 
 
@@ -122,8 +116,17 @@ The layout is specified as a list of lists.
 
 GUI for various operations can be launched by running `nexus_menu.py`
 
+# Appendix
 
+## Installing required packages manually
 
+If you choose not to use environments, give the following command to install required packages:
+
+    conda install configobj future xlutils
+
+Some dependencies are not available via conda yet and need to be installed via pip. Type:
+
+    pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
 
 
 
