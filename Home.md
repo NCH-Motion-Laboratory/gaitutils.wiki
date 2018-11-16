@@ -4,7 +4,7 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 # Installation
 
-## Python and additional libraries
+## Python
 
 Anaconda is the recommended distribution. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, due to btk and Nexus being Python 2 only.
 
@@ -17,19 +17,6 @@ It is not necessary (and not recommended) to add Anaconda to system path during 
 Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
 
 Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
-
-## Installing gaitutils via git
-
-Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
-
-    git clone https://github.com/jjnurminen/gaitutils
-
-If you get a connection error, you may need to set an HTTP proxy first. This can be permanently configured for git by typing:
-
-    git config --global http.proxy http://myproxy.org:8080
-    git config --global https.proxy https://myproxy.org:8080
-
-Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
 ## Creating the conda environment
 
@@ -125,6 +112,19 @@ If you choose not to use environments, give the following command to install req
 Some dependencies are not available via conda yet and need to be installed via pip. Type:
 
     pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
+
+## Installing gaitutils via git
+
+Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
+
+    git clone https://github.com/jjnurminen/gaitutils
+
+If you get a connection error, you may need to set an HTTP proxy first. This can be permanently configured for git by typing:
+
+    git config --global http.proxy http://myproxy.org:8080
+    git config --global https.proxy https://myproxy.org:8080
+
+Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
 
 
