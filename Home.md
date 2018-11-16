@@ -18,6 +18,7 @@ Conda supports a feature called environments. Each enviroment can have its own P
 
 Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
 
+
 ## Creating the conda environment
 
 Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
@@ -29,7 +30,11 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils_py2
 
+NOTE: the automatically installed gaitutils package in the environment is currently broken - please see Appendix for install via git
+
 ## Activating the environment automatically - Windows shells
+
+TODO
 
 ## Activating the environment automatically - bash-style shells
 
@@ -46,10 +51,13 @@ If you want to be able to read c3d files directly, you need to install the btk P
 
 Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils-py2\Lib\site-packages\btk`
 
+# Verification
 
 To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
 
 `import gaitutils`
+
+without error messages.
 
 # Overview
 
