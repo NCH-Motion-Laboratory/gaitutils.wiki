@@ -23,7 +23,7 @@ Gaitutils comes with a conda enviroment file that allows you to conveniently ins
 
 Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
 
-    curl -O https://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment_py27.yml
+    curl -O http://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment_py27.yml
     conda create -f environment_py27.yml
 
 To activate the environment in Anaconda Prompt, type
