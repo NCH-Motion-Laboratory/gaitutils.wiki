@@ -54,7 +54,7 @@ These commands will activate the uls-py27 enviroment whenever you open git bash.
 
 If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
 
-Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into 'C:\Anaconda2\envs\uls-py27\Lib\site-packages\btk'
+Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\uls-py27\Lib\site-packages\btk`
 
 ## Set up and testing
 
