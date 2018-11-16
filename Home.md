@@ -39,21 +39,6 @@ If you want to be able to read c3d files directly, you need to install the btk P
 
 Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils-py2\Lib\site-packages\btk`
 
-## Set up and testing
-
-After cloning, you could setup the package for use by running
-   
-    python setup.py
-
-in the package directory. However due to the to the package still being frequently updated, it's more convenient to use
-   
-    python setup.py develop
-
-in which case you don't have to reinstall the package after updates. Then to update your local copy, just run
-
-    git pull
-
-in the package directory. This will get the latest changes from the GitHub repository.
 
 To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
 
@@ -126,5 +111,18 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
+After cloning, you could setup the package for use by running
+   
+    python setup.py
+
+in the package directory. However due to the to the package still being frequently updated, it's more convenient to use
+   
+    python setup.py develop
+
+in which case you don't have to reinstall the package after updates. Then to update your local copy, just run
+
+    git pull
+
+in the package directory. This will get the latest changes from the GitHub repository.
 
 
