@@ -6,8 +6,6 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 # Installation
 
-Gaitutils requires a Python distribution. If you don't have Python on your system, it needs to be installed first.
-
 ## Python and additional libraries
 
 Anaconda is the recommended distribution. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, due to btk and Nexus being Python 2 only.
@@ -20,7 +18,7 @@ It is not necessary (and not recommended) to add Anaconda to system path during 
 
 Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
 
-Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). Please see a later section on how to use it. If you want to install the packages manually, see the appendix.
+Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
 
 ## Installing gaitutils via git
 
@@ -46,15 +44,15 @@ Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give 
 Create a file called `.bashrc` in your home directory. Put the following lines there:
 
     . /c/Anaconda2/etc/profile.d/conda.sh
-    conda activate uls-py27
+    conda activate gaitutils-py27
 
-These commands will activate the uls-py27 enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
+These commands will activate the gaitutils-py27 enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
 ## Installing btk
 
 If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
 
-Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\uls-py27\Lib\site-packages\btk`
+Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils-py27\Lib\site-packages\btk`
 
 ## Set up and testing
 
