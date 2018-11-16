@@ -1,5 +1,3 @@
-NOTE: these docs are seriously work in progress, especially the examples!
-
 # Gaitutils
 
 Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files (requires the btk package). Note that it is still under heavy development.
@@ -88,6 +86,8 @@ The first import of the package (see above) should create a config file named `.
 
 
 # Examples
+
+NOTE: work in progress...
 
 The following examples are designed to run in an IPython shell. Using the Spyder IDE that comes with Anaconda is convenient.
 
