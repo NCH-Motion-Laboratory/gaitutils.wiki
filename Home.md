@@ -115,7 +115,9 @@ Some dependencies are not available via conda yet and need to be installed via p
 
 ## Installing gaitutils via git
 
-Gaitutils itself can be installed by downloading the package (e.g. in zip format) from the main GitHub page. However, the recommended way is to use the git version control system, so you can easily update your local copy. Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
+Installing via git allows you to use the latest package version directly from the repository.
+
+Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
 
     git clone https://github.com/jjnurminen/gaitutils
 
@@ -130,11 +132,11 @@ After cloning, you could setup the package for use by running
    
     python setup.py
 
-in the package directory. However due to the to the package still being frequently updated, it's more convenient to use
+in the package directory. However due to the to the package being frequently updated, it's more convenient to use
    
     python setup.py develop
 
-in which case you don't have to reinstall the package after updates. Then to update your local copy, just run
+in which case you don't have to reinstall the package after updates. To update your local copy, just run
 
     git pull
 
