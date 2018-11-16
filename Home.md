@@ -22,9 +22,16 @@ Gaitutils comes with a conda enviroment file that allows you to conveniently ins
 
 Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
 
+    curl -O https://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment_py27.yml
     conda create -f environment_py27.yml
 
-## Activating the environment automatically
+To activate the environment in Anaconda Prompt, type
+
+    conda activate gaitutils_py2
+
+## Activating the environment automatically - Windows shells
+
+## Activating the environment automatically - bash-style shells
 
 Create a file called `.bashrc` in your home directory. Put the following lines there:
 
