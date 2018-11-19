@@ -53,11 +53,11 @@ Unfortunately, btk is always installed into the conda root environment. Thus, if
 
 # Verification
 
-To verify your installation is ok, start up interactive Python (IPython or Spyder IDE). If the installation was successful, you should be able to do:
+To verify your installation is ok, type:
 
-`import gaitutils`
+    python -c 'import gaitutils'
 
-without error messages.
+which should run without any error messages.
 
 # Overview
 
