@@ -41,9 +41,9 @@ TODO
 Create a file called `.bashrc` in your home directory. Put the following lines there:
 
     . /c/Anaconda2/etc/profile.d/conda.sh
-    conda activate gaitutils-py2
+    conda activate gaitutils
 
-These commands will activate the gaitutils-py2 enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
+These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
 ## Installing btk
 
