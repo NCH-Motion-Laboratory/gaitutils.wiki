@@ -30,7 +30,11 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
-NOTE: the automatically installed gaitutils package in the environment is currently broken. Please install the environment as above and then see Appendix for install via git.
+## Installing btk
+
+If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
+
+Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
 ## Activating the environment automatically - Windows shells
 
@@ -45,11 +49,6 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
 
 These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
-## Installing btk
-
-If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
-
-Unfortunately, btk is always installed into the conda root environment. Thus, if you are using the environment feature as suggested above, copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils-py2\Lib\site-packages\btk`
 
 # Verification
 
