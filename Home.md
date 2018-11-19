@@ -30,6 +30,8 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
+This will activate the environment for the current session. To activate it every time you open the shell, see the appendix.
+
 ## Installing btk
 
 If you want to be able to read c3d files directly, you need to additionally install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3. Choose either 32- or 64-bit version, according to which Python you installed.
@@ -44,19 +46,6 @@ To verify your installation is ok, type:
 
 which should run without any error messages.
 
-
-## Activating the environment automatically - Windows shells
-
-TODO
-
-## Activating the environment automatically - bash-style shells
-
-Create a file called `.bashrc` in your home directory. Put the following lines there:
-
-    . /c/Anaconda2/etc/profile.d/conda.sh
-    conda activate gaitutils
-
-These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
 
 # Overview
@@ -102,6 +91,19 @@ The layout is specified as a list of lists.
 GUI for various operations can be launched by running `nexus_menu.py`
 
 # Appendix
+
+## Activating the environment automatically - Windows shells
+
+TODO
+
+## Activating the environment automatically - bash-style shells
+
+Create a file called `.bashrc` in your home directory. Put the following lines there:
+
+    . /c/Anaconda2/etc/profile.d/conda.sh
+    conda activate gaitutils
+
+These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
 ## Installing required packages manually
 
