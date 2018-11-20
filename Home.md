@@ -46,6 +46,25 @@ To verify your installation is ok, type:
 
 which should run without any error messages.
 
+# Package configuration
+
+The first import of the package (see above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
+
+Important settings to customize are described below, by section:
+
+## [general]
+
+If you want to plot normal data for Plug-in Gait variables, edit `normaldata_files` to reflect the path to your normaldata file. `.gcd` and `.xlsx` (Polygon normal data export) file formats are supported.
+
+## [emg]
+
+Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG').
+
+`channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'
+
+
+
+
 
 
 # Overview
@@ -56,9 +75,6 @@ The `gaitutils` package can be used like any other package, i.e. interactively f
 
 There is also a GUI for running various operations (see 'Nexus menu' below)
 
-# Package configuration
-
-The first import of the package (see above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. Settings in this file will override the `default.cfg` which comes with the package. 
 
 
 # Examples
