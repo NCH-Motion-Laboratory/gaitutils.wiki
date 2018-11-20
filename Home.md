@@ -167,7 +167,7 @@ NOTE: if you already installed via the environment, you should first do:
 
     pip uninstall gaitutils
 
-Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
+Open up the git bash shell. Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
 
     git clone https://github.com/jjnurminen/gaitutils
 
