@@ -18,8 +18,6 @@ Conda supports a feature called environments. Each enviroment can have its own P
 
 Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
 
-Using the bash shell 
-
 ## Creating the conda environment
 
 Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
@@ -31,7 +29,7 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
-This will activate the environment for the current session. To activate it every time you open the shell, see the appendix.
+This will activate the environment for the current session. For instructions on how to activate it every time you open the shell, see the Appendix.
 
 ## Installing btk
 
