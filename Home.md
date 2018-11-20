@@ -93,6 +93,7 @@ After installation and activating the Python environment, you should be able to 
 
 Try running `nexus_menu.py` which gives a GUI for running some common operations:
 
+![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
 
 There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
 
