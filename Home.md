@@ -6,36 +6,30 @@ Gaitutils can be used to extract, process and visualize gait data (raw data, mod
 
 ## Python
 
-Anaconda is the recommended distribution. Either the 32-bit or 64-bit version should work. At this time, only Python 2.7 is supported, due to btk and Nexus being Python 2 only.
+[Anaconda](https://www.anaconda.com/download/) is the recommended distribution. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below).
 
-Download Anaconda from https://www.continuum.io/downloads and install. Installing as a regular user may make things easier, since then you can install new packages without admin privileges.
-
-It is not necessary (and not recommended) to add Anaconda to system path during installation.
-
-## Configuring conda
+## Installation via environment file
 
 Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
 
-Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
+Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the Appendix instead.
 
-## Creating the conda environment
-
-Open Anaconda Prompt from Windows menu. Change to the gaitutils directory. Give the command
+Open Anaconda Prompt from Windows menu. Give the command
 
     curl -O http://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment.yml
     conda create -f environment.yml
 
-To activate the environment in Anaconda Prompt, type
+Then to activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
-This will activate the environment for the current session. For instructions on how to activate it every time you open the shell, see the Appendix.
+This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix.
 
 ## Installing btk
 
-If you want to be able to read c3d files directly, you need to additionally install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose either 32- or 64-bit version, according to which Python you installed.
+If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose either 32- or 64-bit version, according to which Python you installed.
 
-Unfortunately, the btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
+The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
 ## Verification
 
