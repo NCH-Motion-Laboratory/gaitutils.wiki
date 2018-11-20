@@ -159,7 +159,7 @@ Some dependencies are not available via conda yet and need to be installed via p
 
 Installing the git version control system allows you to use the latest package version directly from the repository, so there is no need to wait for PyPi releases of the package. With Git for Windows, you also get a minimal Unix-style environment with a bash shell. This can be more convenient than Windows native shells. See https://gitforwindows.org/
 
-## Cloning gaitutils
+## Using gaitutils cloned from version control
 
 NOTE: if you already installed via the environment, you should first do:
 
