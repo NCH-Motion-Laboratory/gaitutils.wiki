@@ -101,7 +101,9 @@ There are other command line scripts. See the `nexus_scripts` directory of the p
 
 ## Using the Python package
 
-The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following.
+The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
+
+### Plotting Plug-in Gait variables
 
 Load some data in Nexus. Run at least recon, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
 
