@@ -27,7 +27,9 @@ This will activate the environment for the current session only. For instruction
 
 ## Installing btk
 
-If you want to be able to read c3d files directly, you need to install the btk Python bindings. Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose either 32- or 64-bit version, according to which Python you installed.
+If you want to be able to read c3d files directly, you need to install the btk Python bindings. For use with Nexus only, this step is not necessary.
+
+Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose either 32- or 64-bit version, according to which Python you installed.
 
 The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
