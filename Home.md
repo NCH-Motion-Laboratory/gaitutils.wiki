@@ -18,6 +18,7 @@ Conda supports a feature called environments. Each enviroment can have its own P
 
 Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the appendix.
 
+Using the bash shell 
 
 ## Creating the conda environment
 
@@ -146,11 +147,13 @@ Some dependencies are not available via conda yet and need to be installed via p
 
     pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
 
-## Installing gaitutils via git
+## Installing Git for Windows
 
-Installing via git allows you to use the latest package version directly from the repository.
+Installing the git version control system allows you to use the latest package version directly from the repository, so there is no need to wait for PyPi releases of the package. With Git for Windows, you also get a minimal Unix-style environment with a bash shell. This can be more convenient than Windows native shells. See https://gitforwindows.org/
 
-Install e.g. Git for Windows from https://git-scm.com/download/win. Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
+## Cloning gaitutils
+
+Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
 
     git clone https://github.com/jjnurminen/gaitutils
 
@@ -161,15 +164,11 @@ If you get a connection error, you may need to set an HTTP proxy first. This can
 
 Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
 
-After cloning, you could setup the package for use by running
-   
-    python setup.py
+Set up the package for use by typing
 
-in the package directory. However due to the to the package being frequently updated, it's more convenient to use
-   
     python setup.py develop
 
-in which case you don't have to reinstall the package after updates. To update your local copy, just run
+To update your local copy, just run
 
     git pull
 
