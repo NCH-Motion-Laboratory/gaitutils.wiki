@@ -14,7 +14,7 @@ Conda supports a feature called environments. Each enviroment can have its own P
 
 Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the Appendix instead.
 
-Open Anaconda Prompt from Windows menu. Give the command
+Open Anaconda Prompt from Windows menu. Give the commands
 
     curl -O http://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment.yml
     conda create -f environment.yml
