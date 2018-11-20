@@ -25,6 +25,12 @@ Then to activate the environment in Anaconda Prompt, type
 
 This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. 
 
+## Updating the package
+
+To update, give the command
+    
+    pip install --upgrade gaitutils
+
 ## Installing btk
 
 If you want to be able to read c3d files directly, you need to install the btk Python bindings. For use with Nexus only, this step is not necessary.
@@ -131,6 +137,12 @@ There are other command line scripts. See the `nexus_scripts` directory of the p
 
 
 # Appendix
+
+## Updating the Python environment
+
+In addition to the package, it's a good idea to also occasionally update the environment. This can be done by 
+
+    conda update --all
 
 ## Activating the environment automatically - Windows shells
 
