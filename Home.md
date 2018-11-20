@@ -23,7 +23,7 @@ Then to activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
-This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix.
+This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. 
 
 ## Installing btk
 
@@ -89,7 +89,9 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 
 ## Using command-line scripts
 
-After installation and activating the Python environment, you should be able to run command-line scripts included within the package. Try running `nexus_menu.py` which gives a GUI for running some common operations:
+After installation and activating the Python environment, you should be able to run command-line scripts included within the package. However if using a Windows shell (e.g. Anaconda prompt), note that Anaconda does not associate .py files with the Python interpreter, which means you cannot run them directly. To associate, right-click on any Python file, select 'Open in application...' and browse to C:\Anaconda3\envs\gaitutils\python.exe. 
+
+Try running `nexus_menu.py` which gives a GUI for running some common operations:
 
 
 There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
