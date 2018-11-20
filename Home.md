@@ -85,21 +85,11 @@ Layouts defines the predetermined plotting layouts. Defaults include layouts suc
 
 This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts. The variables can include any PiG variables and EMG channels.
 
-# Using the package
-
-## Using command-line scripts
-
-After installation and activating the Python environment, you should be able to run command-line scripts included within the package. However if using a Windows shell (e.g. Anaconda prompt), note that Anaconda does not associate .py files with the Python interpreter, which means you cannot run them directly. To associate, right-click on any Python file, select 'Open in application...' and browse to C:\Anaconda3\envs\gaitutils\python.exe. 
-
-Try running `nexus_menu.py` which gives a GUI for running some common operations:
-
-![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
-
-There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
+# Usage examples
 
 ## Using the Python package
 
-The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
+The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
 ### Plotting Plug-in Gait variables
 
@@ -117,6 +107,16 @@ Plotting the sagittal knee angle from Nexus:
 Result:
 
 ![](https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png)
+
+## Using command-line scripts
+
+After installation and activating the Python environment, you should be able to run command-line scripts included within the package. However if using a Windows shell (e.g. Anaconda prompt), note that Anaconda does not associate .py files with the Python interpreter, which means you cannot run them directly. To associate, right-click on any Python file, select 'Open in application...' and browse to C:\Anaconda3\envs\gaitutils\python.exe. 
+
+Try running `nexus_menu.py` which gives a GUI for running some common operations:
+
+![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
+
+There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
 
 
 # Appendix
