@@ -48,9 +48,9 @@ which should run without any error messages.
 
 # Package configuration
 
-The first import of the package (see above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
+The first import of the package (see 'Verification' above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
 
-Important settings to customize are described below, by section:
+The most important settings to customize are described below, by section:
 
 ## [general]
 
@@ -62,8 +62,29 @@ Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG')
 
 `channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'
 
+## [plot]
 
+`default_model_cycles` and  `default_emg_cycles` specify which gait cycles to plot. The options are
 
+* `'all'`: plot all gait cycles
+* `'forceplate'`: plot all cycles that begin on valid forceplate contact
+* `'1st_forceplate'`: plot first forceplate cycle
+* `0`: plot first cycle (NOTE: explicit cycle numbering is zero-based!)
+* `'[0,1]'`: plot first and second cycles
+* `(forceplate, 0)`: plot forceplate cycles, or if there are none, plot first gait cycle
+
+## [autoproc]
+
+Set `eclipse_write_key` to e.g. `'DESCRIPTION'` to automatically update Eclipse fields after processing. Set it to None if you want to leave the Eclipse fields alone. The `enf_descriptions` determines what to write into the Eclipse field.
+
+Set `events_range` to limit automatically marked events to certain coordinate range in the principal gait direction. 
+
+## [layouts]
+
+    lb_kinematics = [['PelvisAnglesX', 'PelvisAnglesY', 'PelvisAnglesZ'],
+                      ['HipAnglesX', 'HipAnglesY', 'HipAnglesZ'],
+                      ['KneeAnglesX', 'KneeAnglesY', 'KneeAnglesZ'],
+                      ['AnkleAnglesX', 'FootProgressAnglesZ', 'AnkleAnglesZ']]
 
 
 
