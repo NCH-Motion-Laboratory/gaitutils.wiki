@@ -157,16 +157,6 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
 
 These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
-## Installing required packages manually
-
-If you choose not to use environments, give the following command to install required packages:
-
-    conda install configobj future xlutils
-
-Some dependencies are not available via conda yet and need to be installed via pip. Type:
-
-    pip install dash dash-renderer dash-html-components dash-core-components plotly pypdf2
-
 ## Installing Git for Windows
 
 Installing the git version control system allows you to use the latest package version directly from the repository, so there is no need to wait for PyPi releases of the package. With Git for Windows, you also get a minimal Unix-style environment with a bash shell. This can be more convenient than Windows native shells. See https://gitforwindows.org/
