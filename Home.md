@@ -161,6 +161,10 @@ Installing the git version control system allows you to use the latest package v
 
 ## Cloning gaitutils
 
+NOTE: if you already installed via the environment, you should first do:
+
+    pip uninstall gaitutils
+
 Open up the git Bash shell (from the Windows menu). Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
 
     git clone https://github.com/jjnurminen/gaitutils
