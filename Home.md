@@ -70,8 +70,8 @@ Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG')
 * `'forceplate'`: plot all cycles that begin on valid forceplate contact
 * `'1st_forceplate'`: plot first forceplate cycle
 * `0`: plot first cycle (NOTE: explicit cycle numbering is zero-based!)
-* `'[0,1]'`: plot first and second cycles
-* `(forceplate, 0)`: plot forceplate cycles, or if there are none, plot first gait cycle
+* A list, e.g. `'[0,1,2]'`: plots first to third cycles
+* A tuple, e.g. `(forceplate, 0)`: plot forceplate cycles, or if there are none, first gait cycle
 
 ## [autoproc]
 
@@ -81,12 +81,14 @@ Set `events_range` to limit automatically marked events to certain coordinate ra
 
 ## [layouts]
 
+Layouts defines the predetermined plotting layouts. Defaults include layouts such as
+
     lb_kinematics = [['PelvisAnglesX', 'PelvisAnglesY', 'PelvisAnglesZ'],
                       ['HipAnglesX', 'HipAnglesY', 'HipAnglesZ'],
                       ['KneeAnglesX', 'KneeAnglesY', 'KneeAnglesZ'],
                       ['AnkleAnglesX', 'FootProgressAnglesZ', 'AnkleAnglesZ']]
 
-
+This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts. The variables can include any PiG variables and EMG channels.
 
 # Overview
 
