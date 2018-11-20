@@ -91,22 +91,35 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
-### Plotting Plug-in Gait variables
+### Code examples
 
-Load some data in Nexus. Run at least recon, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
+## Extracting data from a gait trial
 
-Plotting the sagittal knee angle from Nexus:
+Load a gait trial in Nexus. Run at least reconstruct, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
+
+Loading the trial into Python:
+
+    import gaitutils
+
+    tr = gaitutils.Trial
+    print tr
+
+Result:
+
+     <Trial | trial: 2018_11_14_seur_paljal_AH02, data source: <ViconNexus.ViconNexus instance at 0x000000000DE62648>, subject: Aamu, gait cycles: 6>
+
+## Plotting Plug-in Gait variables
 
     import gaitutils
 
     pl = gaitutils.Plotter()
     pl.open_nexus_trial()
-    pl.layout = [['KneeAnglesX']]
-    pl.plot_trial()
+    pl.layout = gaitutils.cfg.layouts.lb_kinematics
+    pl.plot_trial(model_cycles='all')
 
 Result:
 
-![](https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png)
+![](https://user-images.githubusercontent.com/8491321/48778450-de853700-ecdd-11e8-8944-19c17b8d7e9d.png)
 
 ## Using command-line scripts
 
