@@ -90,25 +90,20 @@ Layouts defines the predetermined plotting layouts. Defaults include layouts suc
 
 This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts. The variables can include any PiG variables and EMG channels.
 
-# Overview
+# Using the package
 
-The distribution consists of 1) the `gaitutils` Python package and 2) scripts that interact with a running Nexus application. The former is located under the `gaitutils` directory and the latter are under the `gaitutils/nexus_scripts` directory.
+## Using command-line scripts
 
-The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. The scripts are intended to be run from command line (e.g. from the Git Bash shell). They should be in your path after running `setup.py` (runnable from any directory). Alternatively you can create desktop shortcuts for them, or run them from Nexus pipeline.
-
-There is also a GUI for running various operations (see 'Nexus menu' below)
+After installation and activating the Python environment, you should be able to run command-line scripts included within the package. Try running `nexus_menu.py` which gives a GUI for running some common operations:
 
 
+There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
 
-# Examples
+## Using the Python package
 
-NOTE: work in progress...
+The `gaitutils` package can be used like any other package, i.e. interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following.
 
-The following examples are designed to run in an IPython shell. Using the Spyder IDE that comes with Anaconda is convenient.
-
-## Plot Plug-in Gait variables from Vicon Nexus
-
-For this example, load some data in Nexus. Run at least recon, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
+Load some data in Nexus. Run at least recon, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
 
 Plotting the sagittal knee angle from Nexus:
 
@@ -117,17 +112,12 @@ Plotting the sagittal knee angle from Nexus:
     pl = gaitutils.Plotter()
     pl.open_nexus_trial()
     pl.layout = [['KneeAnglesX']]
-    pl.plot_trial(model_cycles='all')
+    pl.plot_trial()
 
 Result:
 
 ![](https://user-images.githubusercontent.com/8491321/31130072-07879e82-a85f-11e7-9bf7-aef438a66423.png)
 
-The layout is specified as a list of lists.
-
-## Nexus menu
-
-GUI for various operations can be launched by running `nexus_menu.py`
 
 # Appendix
 
