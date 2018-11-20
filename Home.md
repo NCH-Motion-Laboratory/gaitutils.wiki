@@ -87,11 +87,9 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 
 # Usage examples
 
-## Using the Python package
+## Code examples
 
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
-
-### Code examples
 
 ## Extracting data from a gait trial
 
