@@ -84,6 +84,12 @@ Result:
 
 ![](https://user-images.githubusercontent.com/8491321/48778450-de853700-ecdd-11e8-8944-19c17b8d7e9d.png)
 
+## Autoprocessing functionality
+
+WIP
+
+
+
 ## Using command-line scripts
 
 After installation and activating the Python environment, you should be able to run command-line scripts included within the package. If you set up a bash-style shell as described in the Appendix, they will run right out of the box. However if running scripts in a Windows shell (e.g. Anaconda prompt) or Windows Explorer, note that Anaconda does not by default associate .py files with the Python interpreter, which means you cannot run them directly. To associate, right-click on any Python file, select 'Open in application...' and browse to `C:\Anaconda2\envs\gaitutils\python.exe` (replace `Anaconda2` with your Python install directory)
