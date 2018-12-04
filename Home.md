@@ -60,7 +60,7 @@ Loading the trial into Python:
 
     import gaitutils
 
-    tr = gaitutils.Trial
+    tr = gaitutils.trial.nexus.trial()
     print tr
 
 Result:
