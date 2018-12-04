@@ -67,6 +67,10 @@ Result:
 
      <Trial | trial: 2018_11_14_seur_paljal_AH02, data source: <ViconNexus.ViconNexus instance at 0x000000000DE62648>, subject: Aamu, gait cycles: 6>
 
+Extracting some marker data as Nx3 NumPy array:
+
+    mdata = tr.marker_data['LHEE']
+
 ## Plotting Plug-in Gait variables
 
     import gaitutils
