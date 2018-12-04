@@ -50,8 +50,6 @@ which should run without any error messages.
 
 # Usage examples
 
-## Code examples
-
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
 ## Extracting data from a gait trial
