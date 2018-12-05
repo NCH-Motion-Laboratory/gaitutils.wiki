@@ -96,6 +96,7 @@ Layouts are defined as lists of lists, where the inner lists are rows of variabl
 
 Result:
 
+    ![image](https://user-images.githubusercontent.com/8491321/49513716-9435b580-f89a-11e8-8ba3-4c18ef39c38a.png)
 
 
 
