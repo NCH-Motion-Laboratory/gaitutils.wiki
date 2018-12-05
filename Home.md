@@ -47,7 +47,6 @@ To verify your installation is ok, type:
 
 which should run without any error messages.
 
-
 # Usage examples
 
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
@@ -86,6 +85,20 @@ Result:
 
 ![](https://user-images.githubusercontent.com/8491321/48778450-de853700-ecdd-11e8-8944-19c17b8d7e9d.png)
 
+## Defining your own layouts for plotting
+
+Layouts are defined as lists of lists, where the inner lists are rows of variables. For example:
+
+    pl = gaitutils.Plotter()
+    pl.open_nexus_trial()
+    pl.layout = [['HipPowerZ', 'KneeMomentX', 'KneeMomentY'], ['HipMomentX', 'HipMomentY', 'HipMomentZ']]
+    pl.plot_trial()
+
+Result:
+
+
+
+
 ## Autoprocessing
 
 The autoprocessing functionality is intended for processing of dynamic trials in gait sessions (may also work for running, but less tested). It works in conjunction with Vicon Nexus and performs the following tasks:
@@ -106,7 +119,7 @@ You can improve the accuracy of forceplate detection by including foot lengths i
 
 After installation and activating the Python environment (e.g. in Anaconda Prompt), you should be able to run command-line scripts included within the package. To start a graphical menu, type
 
-   nexus_menu.py
+    nexus_menu.py
 
 which should show the following window:
 
