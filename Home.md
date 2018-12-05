@@ -71,7 +71,7 @@ Extracting some marker data as Nx3 NumPy array:
 
     mdata = tr.marker_data['LHEE']
 
-## Plotting Plug-in Gait variables
+## Plotting Plug-in Gait lower body kinematics
 
     import gaitutils
 
@@ -84,10 +84,21 @@ Result:
 
 ![](https://user-images.githubusercontent.com/8491321/48778450-de853700-ecdd-11e8-8944-19c17b8d7e9d.png)
 
-## Autoprocessing functionality
+## Autoprocessing
 
-WIP
+The autoprocessing functionality is intended for processing of dynamic trials in gait sessions (may also work for running, but less tested). It works in conjunction with Vicon Nexus and performs the following tasks:
 
+    - run preprocessing pipeline(s)
+    - evaluate forceplate contact for each forceplate and mark the corresponding Eclipse database fields
+    - mark gait events (foot strike and toeoff)
+    - run dynamic model(s)
+    - write trial info (processing results) into Eclipse, e.g. Description or Notes field
+
+You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
+
+In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
+
+You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
 
 
 ## Using command-line scripts
