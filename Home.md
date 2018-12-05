@@ -111,6 +111,9 @@ To plot EMG data, you can then include EMG channel names into the layout. For ex
 
 ![](https://user-images.githubusercontent.com/8491321/49514079-aebc5e80-f89b-11e8-94a4-419288d4c337.png)
 
+## Tagging trials for plotting
+
+You can mark ("tag") trials in Eclipse for consistency plots etc. By default, the tags can be written into Eclipse Notes or Description fields (this can be configured). The default tags are T1, T2, T3, T4; you can change tags in the config. The consistency plots will gather all tagged trials and superpose them on one plot.
 
 ## Autoprocessing
 
