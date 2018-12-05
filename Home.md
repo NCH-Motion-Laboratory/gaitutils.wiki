@@ -88,11 +88,11 @@ Result:
 
 The autoprocessing functionality is intended for processing of dynamic trials in gait sessions (may also work for running, but less tested). It works in conjunction with Vicon Nexus and performs the following tasks:
 
-    - run preprocessing pipeline(s)
-    - evaluate forceplate contact for each forceplate and mark the corresponding Eclipse database fields
-    - mark gait events (foot strike and toeoff)
-    - run dynamic model(s)
-    - write trial info (processing results) into Eclipse, e.g. Description or Notes field
+* run preprocessing pipeline(s)
+* evaluate forceplate contact for each forceplate and mark the corresponding Eclipse database fields
+* mark gait events (foot strike and toeoff)
+* run dynamic model(s)
+* write trial info (processing results) into Eclipse, e.g. Description or Notes field
 
 You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
 
