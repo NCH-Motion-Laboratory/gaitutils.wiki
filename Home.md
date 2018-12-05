@@ -106,6 +106,9 @@ First, you need to configure your EMG device name. See the "Package configuratio
 
 To plot EMG data, you can then include EMG channel names into the layout. For example: 
 
+    pl.layout = [['LGlut', 'RGlut'], ['LHam', 'RHam'], ['LRec', 'RRec']]
+    pl.plot_trial()
+
 ![](https://user-images.githubusercontent.com/8491321/49514079-aebc5e80-f89b-11e8-94a4-419288d4c337.png)
 
 
