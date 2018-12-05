@@ -104,11 +104,11 @@ You can improve the accuracy of forceplate detection by including foot lengths i
 
 ## Using scripts
 
-After installation and activating the Python environment (e.g. in Anaconda Prompt), you should be able to run command-line scripts included within the package. To start the menu, type
+After installation and activating the Python environment (e.g. in Anaconda Prompt), you should be able to run command-line scripts included within the package. To start a graphical menu, type
 
    nexus_menu.py
 
-which gives a GUI for running some common operations:
+which should show the following window:
 
 ![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
 
