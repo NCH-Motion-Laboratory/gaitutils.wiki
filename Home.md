@@ -98,7 +98,15 @@ Result:
 
 ![](https://user-images.githubusercontent.com/8491321/49513716-9435b580-f89a-11e8-8ba3-4c18ef39c38a.png)
 
+By default, only gait cycles that begin with valid forceplate contact are plotted for kinetics variables.
 
+## Plotting EMG data
+
+First, you need to configure your EMG device name. See the "Package configuration" below. Also, configure the channel labels.
+
+To plot EMG data, you can then include EMG channel names into the layout. For example: 
+
+![](https://user-images.githubusercontent.com/8491321/49514079-aebc5e80-f89b-11e8-94a4-419288d4c337.png)
 
 
 ## Autoprocessing
