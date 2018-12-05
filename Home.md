@@ -73,6 +73,8 @@ Extracting some marker data as Nx3 NumPy array:
 
 ## Plotting Plug-in Gait lower body kinematics
 
+Gaitutils comes with some standard layouts, such as lower body kinematics.
+
     import gaitutils
 
     pl = gaitutils.Plotter()
