@@ -51,25 +51,6 @@ which should run without any error messages.
 
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
-## Extracting data from a gait trial
-
-Load a gait trial in Nexus. Run at least reconstruct, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
-
-Loading the trial into Python:
-
-    import gaitutils
-
-    tr = gaitutils.trial.nexus.trial()
-    print tr
-
-Result:
-
-     <Trial | trial: 2018_11_14_seur_paljal_AH02, data source: <ViconNexus.ViconNexus instance at 0x000000000DE62648>, subject: Aamu, gait cycles: 6>
-
-Extracting some marker data as Nx3 NumPy array:
-
-    mdata = tr.marker_data['LHEE']
-
 ## Plotting Plug-in Gait lower body kinematics
 
 Gaitutils comes with some standard layouts, such as lower body kinematics.
@@ -114,6 +95,44 @@ To plot EMG data, you can then include EMG channel names into the layout. For ex
 ## Tagging trials for plotting
 
 You can mark ("tag") trials in Eclipse for consistency plots etc. By default, the tags can be written into Eclipse Notes or Description fields (this can be configured). The default tags are T1, T2, T3, T4; you can change tags in the config. The consistency plots will gather all tagged trials and superpose them on one plot.
+
+## Extracting data from a gait trial in Python
+
+To do your own data processing in Python, you can extract trial data as numpy arrays.
+
+Load a gait trial in Nexus. Run at least reconstruct, label and the Plug-in Gait model. Also mark some foot strikes and toeoffs (at least one gait cycle).
+
+Loading the trial into Python:
+
+    import gaitutils
+
+    tr = gaitutils.trial.nexus.trial()
+    print tr
+
+Result:
+
+     <Trial | trial: 2018_11_14_seur_paljal_AH02, data source: <ViconNexus.ViconNexus instance at 0x000000000DE62648>, subject: Aamu, gait cycles: 6>
+
+Extracting some marker data as Nx3 NumPy array:
+
+    t, mdata = tr.get_marker_data('RASI')
+
+Extracting Plug-in Gait outputs:
+
+    t, mdata = tr.get_model_data('LPelvisAnglesX')
+
+These will give frame-based data for the whole trial. `t` gives the frame number and has length equal to the data. To get data normalized to the first gait cycle, do:
+
+    tr.set_norm_cycle(0)
+    t, mdata = tr.get_model_data['LPelvisAnglesX']
+
+Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0..100%.
+
+`get_cycles` can be used to get a specific gait cycle. For example, to normalize to first cycle with right context and forceplate contact, do:
+
+    cycles = tr.get_cycles({'R': 'forceplate'})  # returns all gait cycles on R that start with forceplate contact
+    cyc = cycles[0]  # pick the 1st one
+    t, mdata = tr.get_model_data['LPelvisAnglesX']  # extract cycle normalized data
 
 ## Autoprocessing
 
