@@ -175,7 +175,7 @@ If you want to plot normal data for Plug-in Gait variables, edit `normaldata_fil
 
 ## [emg]
 
-Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG').
+Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified except by name. This setting does not affect reading c3d files.
 
 `channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'
 
