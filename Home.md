@@ -83,7 +83,7 @@ By default, only gait cycles that begin with valid forceplate contact are plotte
 
 ## Plotting EMG data
 
-First, you need to configure your EMG device name. See the "Package configuration" below. Also, configure the channel labels.
+First, you need to configure your EMG device name. See the "Package configuration" below. Also, configure the channel labels to get nicer plots.
 
 To plot EMG data, you can then include EMG channel names into the layout. For example: 
 
