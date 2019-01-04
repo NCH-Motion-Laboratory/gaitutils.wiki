@@ -124,7 +124,7 @@ Extracting Plug-in Gait outputs:
 These will give frame-based data for the whole trial. `t` gives the frame number and has length equal to the data. To get data normalized to the first gait cycle, do:
 
     tr.set_norm_cycle(0)
-    t, mdata = tr.get_model_data['LPelvisAnglesX']
+    t, mdata = tr.get_model_data('LPelvisAnglesX')
 
 Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0..100%.
 
@@ -132,7 +132,7 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
 
     cycles = tr.get_cycles({'R': 'forceplate'})  # returns all gait cycles on R that start with forceplate contact
     cyc = cycles[0]  # pick the 1st one
-    t, mdata = tr.get_model_data['LPelvisAnglesX']  # extract cycle normalized data
+    t, mdata = tr.get_model_data('LPelvisAnglesX')  # extract cycle normalized data
 
 ## Autoprocessing
 
