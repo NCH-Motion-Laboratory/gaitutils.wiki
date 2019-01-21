@@ -153,7 +153,7 @@ In Nexus Data management window, browse to the session you want to process. Make
 
 You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
 
-## Using scripts
+## Launching the menu and other scripts
 
 After installation and activating the Python environment (e.g. in Anaconda Prompt), you should be able to run command-line scripts included within the package. To start a graphical menu, type
 
@@ -164,7 +164,6 @@ which should show the following window:
 ![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
 
 There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
-
 
 # Package configuration
 
