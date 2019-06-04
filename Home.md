@@ -28,11 +28,23 @@ To activate the environment in Anaconda Prompt, type
 
 This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. 
 
-## Updating the package
+## Verification
 
-To update, give the command
-    
-    pip install --upgrade gaitutils
+To verify your installation is ok, type:
+
+    python -c 'import gaitutils'
+
+which should run without any error messages.
+
+## Starting the menu
+
+After activating the environment, you can run
+
+    gaitmenu
+
+to start the graphical user interface.
+
+FIXME: how to create shortcut
 
 ## Installing btk
 
@@ -42,13 +54,13 @@ Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. 
 
 The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
-## Verification
+## Updating the package
 
-To verify your installation is ok, type:
+To update, give the command
+    
+    pip install --upgrade gaitutils
 
-    python -c 'import gaitutils'
 
-which should run without any error messages.
 
 # Usage examples
 
