@@ -52,6 +52,9 @@ which should run without any error messages.
 
 # Usage examples
 
+NOTE: examples are out of date and being upgraded for 0.12
+
+
 The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
 ## Plotting Plug-in Gait lower body kinematics
