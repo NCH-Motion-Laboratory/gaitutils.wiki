@@ -18,7 +18,7 @@ Open Anaconda Prompt from Windows menu. Download the environment specification b
 
     curl -O http://raw.githubusercontent.com/jjnurminen/gaitutils/master/environment.yml
 
-Alternatively, if `curl` does not work, download `environment.yml` by visiting the link given in the above command and saving the file. Then create the environment by typing:
+Alternatively, if `curl` does not work, download `environment.yml` by visiting the link given in the above command and saving the file. Make sure that it is saved under the correct filename - the browser save dialog may change the name. Then create the environment by typing:
 
     conda env create -f environment.yml
 
@@ -42,15 +42,15 @@ After activating the environment, you can run
 
     gaitmenu
 
-to start the graphical user interface.
+to start the graphical user interface to gaitutils. To create a desktop shortcut, type
 
-FIXME: how to create shortcut
+    gaitmenu_create_shortcut
 
 ## Installing btk
 
 If you want to be able to read c3d files directly, you need to install the btk Python bindings. For use with Nexus only, this step is not necessary.
 
-Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose either 32- or 64-bit version, according to which Python you installed.
+Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose the 32- or 64-bit version according to which Conda version you installed.
 
 The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
@@ -61,13 +61,9 @@ To update, give the command
     pip install --upgrade gaitutils
 
 
+# Usage
 
-# Usage examples
-
-NOTE: examples are out of date and being upgraded for 0.12
-
-
-The package can be used interactively from IPython or in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
+In addition to the graphical user interface, you can import the package in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
 
 ## Plotting Plug-in Gait lower body kinematics
 
