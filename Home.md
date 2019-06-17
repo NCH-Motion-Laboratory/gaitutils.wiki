@@ -63,9 +63,9 @@ To update, give the command
 
 # Using the graphical menu
 
-## Tagging trials for plotting
+## Plotting trials
 
-You can mark ("tag") trials in Eclipse for consistency plots etc. By default, the tags can be written into Eclipse Notes or Description fields (this can be configured). The default tags are T1, T2, T3, T4; you can change tags in the config. The consistency plots will gather all tagged trials and superpose them on one plot.
+You can plot either the current trial or 'tagged' trials from the current session. Tags refer to specific strings in the Eclipse database for the trials. By default, the tags are searched for in Eclipse 'Notes' and 'Description' fields (this can be configured). The default tags are E1, E2, E3, E4, T1, T2, T3, T4. You can change the tags in the config (see below).
 
 ## Autoprocessing
 
@@ -125,11 +125,9 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
     cyc = cycles[0]  # pick the 1st one
     t, mdata = tr.get_model_data('LPelvisAnglesX')  # extract cycle normalized data
 
-
 # Package configuration
 
-The first import of the package (see 'Verification' above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings.
-
+The first import of the package (see 'Verification' above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. You can also change config items from the graphical user interface. 
 The most important settings to customize are described below, by section:
 
 ## [general]
