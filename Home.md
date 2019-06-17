@@ -87,7 +87,7 @@ You can improve the accuracy of forceplate detection by including foot lengths i
 
 In addition to the graphical user interface, you can import the package in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda. Note that you have to start the Python interpreter in the gaitutils environment - if you installed Anaconda, the Windows menu should already have an entry that runs Spyder in the correct environment.
 
-## Extracting data from a gait trial in Python
+## Example: extracting data from a gait trial in Python
 
 To do your own data processing in Python, you can extract trial data as numpy arrays.
 
