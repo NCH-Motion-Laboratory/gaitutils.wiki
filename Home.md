@@ -61,54 +61,31 @@ To update, give the command
     pip install --upgrade gaitutils
 
 
-# Usage
-
-In addition to the graphical user interface, you can import the package in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda and try the following examples:
-
-## Plotting Plug-in Gait lower body kinematics
-
-Gaitutils comes with some standard layouts, such as lower body kinematics.
-
-    import gaitutils
-
-    pl = gaitutils.Plotter()
-    pl.open_nexus_trial()
-    pl.layout = gaitutils.cfg.layouts.lb_kinematics
-    pl.plot_trial(model_cycles='all')
-
-Result:
-
-![](https://user-images.githubusercontent.com/8491321/48778450-de853700-ecdd-11e8-8944-19c17b8d7e9d.png)
-
-## Defining your own layouts for plotting
-
-Layouts are defined as lists of lists, where the inner lists are rows of variables. For example:
-
-    pl = gaitutils.Plotter()
-    pl.open_nexus_trial()
-    pl.layout = [['HipPowerZ', 'KneeMomentX', 'KneeMomentY'], ['HipMomentX', 'HipMomentY', 'HipMomentZ']]
-    pl.plot_trial()
-
-Result:
-
-![](https://user-images.githubusercontent.com/8491321/49513716-9435b580-f89a-11e8-8ba3-4c18ef39c38a.png)
-
-By default, only gait cycles that begin with valid forceplate contact are plotted for kinetics variables.
-
-## Plotting EMG data
-
-First, you need to configure your EMG device name. See the "Package configuration" below. Also, configure the channel labels to get nicer plots.
-
-To plot EMG data, you can then include EMG channel names into the layout. For example: 
-
-    pl.layout = [['LGlut', 'RGlut'], ['LHam', 'RHam'], ['LRec', 'RRec']]
-    pl.plot_trial()
-
-![](https://user-images.githubusercontent.com/8491321/49514079-aebc5e80-f89b-11e8-94a4-419288d4c337.png)
+# Using the graphical menu
 
 ## Tagging trials for plotting
 
 You can mark ("tag") trials in Eclipse for consistency plots etc. By default, the tags can be written into Eclipse Notes or Description fields (this can be configured). The default tags are T1, T2, T3, T4; you can change tags in the config. The consistency plots will gather all tagged trials and superpose them on one plot.
+
+## Autoprocessing
+
+The autoprocessing functionality is intended for processing of dynamic trials in gait sessions (may also work for running, but less tested). It works in conjunction with Vicon Nexus and performs the following tasks:
+
+* run preprocessing pipeline(s)
+* evaluate forceplate contact for each forceplate and mark the corresponding Eclipse database fields
+* mark gait events (foot strike and toeoff)
+* run dynamic model(s)
+* write trial info (processing results) into Eclipse, e.g. Description or Notes field
+
+You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
+
+In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
+
+You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
+
+# Using the package in your own scripts
+
+In addition to the graphical user interface, you can import the package in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda. Note that you have to start the Python interpreter in the gaitutils environment - if you installed Anaconda, the Windows menu should already have an entry that runs Spyder in the correct environment.
 
 ## Extracting data from a gait trial in Python
 
@@ -148,33 +125,6 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
     cyc = cycles[0]  # pick the 1st one
     t, mdata = tr.get_model_data('LPelvisAnglesX')  # extract cycle normalized data
 
-## Autoprocessing
-
-The autoprocessing functionality is intended for processing of dynamic trials in gait sessions (may also work for running, but less tested). It works in conjunction with Vicon Nexus and performs the following tasks:
-
-* run preprocessing pipeline(s)
-* evaluate forceplate contact for each forceplate and mark the corresponding Eclipse database fields
-* mark gait events (foot strike and toeoff)
-* run dynamic model(s)
-* write trial info (processing results) into Eclipse, e.g. Description or Notes field
-
-You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
-
-In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
-
-You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
-
-## Launching the menu and other scripts
-
-After installation and activating the Python environment (e.g. in Anaconda Prompt), you should be able to run command-line scripts included within the package. To start a graphical menu, type
-
-    nexus_menu.py
-
-which should show the following window:
-
-![](https://user-images.githubusercontent.com/8491321/48777976-b5b07200-ecdc-11e8-9924-7527b65e3060.png)
-
-There are other command line scripts. See the `nexus_scripts` directory of the package for examples.
 
 # Package configuration
 
@@ -228,10 +178,6 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 In addition to the package, it's a good idea to also occasionally update the environment. This can be done by 
 
     conda update --all
-
-## Activating the environment automatically - Windows shells
-
-TODO
 
 ## Activating the environment automatically - bash-style shells
 
