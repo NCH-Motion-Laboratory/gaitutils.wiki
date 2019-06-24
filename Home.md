@@ -65,7 +65,9 @@ To update, give the command
 
 ## Plotting trials
 
-You can plot either the current trial or 'tagged' trials from the current session. Tags refer to specific strings in the Eclipse database for the trials. By default, the tags are searched for in Eclipse 'Notes' and 'Description' fields (this can be configured). The default tags are E1, E2, E3, E4, T1, T2, T3, T4. You can change the tags in the config (see below).
+The graphical interface allows plotting of trials from running Vicon Nexus instance. You can plot either the current trial or 'tagged' trials from the current session. Tags refer to specific strings in the Eclipse database. By default, the tags are searched for in Eclipse 'Notes' and 'Description' fields (this can be configured). The default tags are E1, E2, E3, E4, T1, T2, T3, T4. You can change the tags in the config (see below).
+
+The layout defines the variables to plot. Some common layouts such as Plug-in Gait come predefined with the software. You can also define your own layouts. Data can be plotted either normalized to gait cycles (the cycles to use are defined in the options) or unnormalized.
 
 ## Autoprocessing
 
@@ -124,6 +126,9 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
     cycles = tr.get_cycles({'R': 'forceplate'})  # returns all gait cycles on R that start with forceplate contact
     cyc = cycles[0]  # pick the 1st one
     t, mdata = tr.get_model_data('LPelvisAnglesX')  # extract cycle normalized data
+
+## Example: plotting data
+
 
 # Package configuration
 
