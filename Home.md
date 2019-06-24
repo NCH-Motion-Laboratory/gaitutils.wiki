@@ -131,12 +131,15 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
 
 ## Example: plotting data
 
-    from gaitutils import sessionutils, nexus
-    from gaitutils.viz import plots
+This example plots lower body kinematics and kinetics from two c3d files using the matplotlib backend.
 
-    c3ds = sessionutils.get_c3ds(nexus.get_sessionpath())
+    from gaitutils.viz import plots, show_fig
 
-    plots.plot_c3ds(c3ds)
+    c3ds = ['data1.c3d', 'data2.c3d']
+
+    fig = plots.plot_c3ds(c3ds, layout_name='lb_kin', backend='matplotlib')
+    show_fig(fig)
+
 
 # Package configuration
 
