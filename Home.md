@@ -95,9 +95,9 @@ Load a gait trial in Nexus. Run at least reconstruct, label and the Plug-in Gait
 
 Loading the trial into Python:
 
-    import gaitutils
+    from gaitutils import trial
 
-    tr = gaitutils.trial.nexus.trial()
+    tr = trial.nexus_trial()
     print tr
 
 Result:
