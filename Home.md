@@ -67,7 +67,9 @@ To update, give the command
 
 The graphical interface allows plotting of trials from running Vicon Nexus instance. You can plot either the current trial or 'tagged' trials from the current session. Tags refer to specific strings in the Eclipse database. By default, the tags are searched for in Eclipse 'Notes' and 'Description' fields (this can be configured). The default tags are E1, E2, E3, E4, T1, T2, T3, T4. You can change the tags in the config (see below).
 
-The layout defines the variables to plot. Some common layouts such as Plug-in Gait come predefined with the software. You can also define your own layouts. Data can be plotted either normalized to gait cycles (the cycles to use are defined in the options) or unnormalized.
+The layout defines the variables to plot. Some common layouts such as Plug-in Gait come predefined with the software. You can also define your own layouts.
+
+Two different plotting backends are currently supported: plotly and matplotlib. The Plotly backend creates interactive plots in a web browser. The matplotlib package creates static plots that may be more useful for hardcopies.
 
 ## Autoprocessing
 
@@ -87,7 +89,7 @@ You can improve the accuracy of forceplate detection by including foot lengths i
 
 # Using the package in your own scripts
 
-In addition to the graphical user interface, you can import the package in your own Python scripts. Launch IPython or the Spyder IDE that comes with Anaconda. Note that you have to start the Python interpreter in the gaitutils environment - if you installed Anaconda, the Windows menu should already have an entry that runs Spyder in the correct environment.
+In addition to the graphical user interface, you can import the package in your own Python scripts. To try it out, launch e.g. the Spyder IDE that comes with Anaconda and run some of the examples below. Note that you have to start the Python interpreter in the gaitutils environment - if you installed Anaconda, the Windows menu should already have an entry that runs Spyder in the correct environment.
 
 ## Example: extracting data from a gait trial in Python
 
@@ -129,6 +131,12 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
 
 ## Example: plotting data
 
+    from gaitutils import sessionutils, nexus
+    from gaitutils.viz import plots
+
+    c3ds = sessionutils.get_c3ds(nexus.get_sessionpath())
+
+    plots.plot_c3ds(c3ds)
 
 # Package configuration
 
