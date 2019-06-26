@@ -78,11 +78,13 @@ The autoprocessing functionality is intended for processing of dynamic trials in
 
 You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
 
+NOTE: pipelines with multiple operations may cause Nexus to occasionally crash. If you experience this, break your preprocessing pipeline into several smaller pipelines and specify them in the gaitutils configuration instead.
+
 In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
 
 You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
 
-# Using the package in your own scripts
+# Using the package API in your own scripts
 
 In addition to the graphical user interface, you can import the package in your own Python scripts. To try it out, launch e.g. the Spyder IDE that comes with Anaconda and run some of the examples below. Note that you have to start the Python interpreter in the gaitutils environment - if you installed Anaconda, the Windows menu should already have an entry that runs Spyder in the correct environment.
 
@@ -135,10 +137,10 @@ This example plots lower body kinematics and kinetics from two c3d files using t
     fig = plots.plot_c3ds(c3ds, layout_name='lb_kin', backend='matplotlib')
     show_fig(fig)
 
-
 # Package configuration
 
-The first import of the package (see 'Verification' above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. You can also change config items from the graphical user interface. 
+The first import of the package (see 'Verification' above) should create a config file named `.gaitutils.cfg` in your home directory. You can edit the file to reflect your own system settings. You can also change config items from the graphical user interface (go to File/Options) and save either into `.gaitutils.cfg` (will be automatically loaded on startup) or some other file.
+
 The most important settings to customize are described below, by section:
 
 ## [general]
