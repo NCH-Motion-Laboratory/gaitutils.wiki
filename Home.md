@@ -2,6 +2,8 @@
 
 Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files (requires the btk package). Note that it is still under heavy development.
 
+This is a 'quick start' guide to help with installation and use of the graphical interface. The Python API is not comprehensively documented but may be in the future, especially if I get requests for that.
+
 # Installation
 
 ## Python
@@ -53,13 +55,6 @@ If you want to be able to read c3d files directly, you need to install the btk P
 Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose the 32- or 64-bit version according to which Conda version you installed.
 
 The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
-
-## Updating the package
-
-To update, give the command
-    
-    pip install --upgrade gaitutils
-
 
 # Using the graphical menu
 
@@ -187,6 +182,12 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 
 # Appendix
 
+## Updating the package
+
+To update, give the command
+    
+    pip install --upgrade gaitutils
+
 ## Updating the Python environment
 
 In addition to the package, it's a good idea to also occasionally update the environment. This can be done by 
@@ -201,36 +202,4 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
     conda activate gaitutils
 
 These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
-
-## Installing Git for Windows
-
-Installing the git version control system allows you to use the latest package version directly from the repository, so there is no need to wait for PyPi releases of the package. With Git for Windows, you also get a minimal Unix-style environment with a bash shell. This can be more convenient than Windows native shells. See https://gitforwindows.org/
-
-## Using gaitutils cloned from version control
-
-NOTE: if you already installed via the environment, you should first do:
-
-    pip uninstall gaitutils
-
-Open up the git bash shell. Inside the shell, change the directory to wherever you want to install (`cd directory`) and clone the repository by typing
-
-    git clone https://github.com/jjnurminen/gaitutils
-
-If you get a connection error, you may need to set an HTTP proxy first. This can be permanently configured for git by typing:
-
-    git config --global http.proxy http://myproxy.org:8080
-    git config --global https.proxy https://myproxy.org:8080
-
-Replace `myproxy.org` and 8080 by whatever proxy/port you are using.
-
-Set up the package for use by typing
-
-    python setup.py develop
-
-To update your local copy, just run
-
-    git pull
-
-in the package directory. This will get the latest changes from the GitHub repository.
-
 
