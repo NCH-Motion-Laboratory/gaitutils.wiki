@@ -46,7 +46,7 @@ After activating the environment, you can run
 
 to start the graphical user interface to gaitutils. To create a desktop shortcut, type
 
-    gaitmenu_create_shortcut
+    gaitmenu_make_shortcut
 
 ## Installing btk
 
