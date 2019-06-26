@@ -187,14 +187,14 @@ This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner b
 ## Updating the package
 
 To update, give the command
-    
-    pip install --upgrade gaitutils
 
-## Updating the Python environment
+    pip install --upgrade https://github.com/jjnurminen/gaitutils/archive/master.zip
 
-In addition to the package, it's a good idea to also occasionally update the environment. This can be done by 
+Occassionally it may be beneficial or necessary to upgrade the dependencies as well. Unfortunately, there's currently no easy way to do this. The best way may be to simply delete the whole environment with 
 
-    conda update --all
+    conda env remove -n gaitutils
+
+and reinstall.
 
 ## Activating the environment automatically - bash-style shells
 
