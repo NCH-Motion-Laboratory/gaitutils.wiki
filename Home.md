@@ -46,6 +46,14 @@ After activating the environment, you can run
 
 to start the graphical user interface to gaitutils.
 
+## Creating a desktop shortcut
+
+In the activated environment, type
+
+    gaitmenu_create_shortcut
+
+An icon should appear on your desktop, which will start the menu in the correct environment.
+
 ## Installing btk
 
 If you want to be able to read c3d files directly, you need to install the btk Python bindings. For use with Nexus only, this step is not necessary.
