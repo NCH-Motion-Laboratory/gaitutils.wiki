@@ -50,7 +50,7 @@ to start the graphical user interface to gaitutils.
 
 In the activated environment, type
 
-    gaitmenu_create_shortcut
+    gaitmenu_make_shortcut
 
 An icon should appear on your desktop, which will start the menu in the correct environment.
 
