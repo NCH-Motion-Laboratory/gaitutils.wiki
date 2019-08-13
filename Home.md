@@ -30,14 +30,6 @@ To activate the environment in Anaconda Prompt, type
 
 This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. 
 
-## Verification
-
-To verify your installation is ok, type:
-
-    python -c 'import gaitutils'
-
-which should run without any error messages.
-
 ## Starting the menu
 
 After activating the environment, you can run
