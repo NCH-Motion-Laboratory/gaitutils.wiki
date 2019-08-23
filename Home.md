@@ -8,7 +8,7 @@ This is a 'quick start' guide to help with installation and use of the graphical
 
 ## Python
 
-[Anaconda](https://www.anaconda.com/download/) is the recommended distribution. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below).
+[Anaconda](https://www.anaconda.com/download/) is the recommended distribution. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea.
 
 ## Installation via environment file
 
