@@ -8,7 +8,7 @@ This is a 'quick start' guide to help with installation and use of the graphical
 
 ## Python
 
-[Anaconda](https://www.anaconda.com/download/) is the recommended distribution. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea.
+[Anaconda](https://www.anaconda.com/download/) is the recommended distribution. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea. Currently, a Python 2.7 environment will be installed for gaitutils, mostly because Vicon Nexus still supports Python 2 only.
 
 ## Installation via environment file
 
