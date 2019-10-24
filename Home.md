@@ -205,7 +205,7 @@ These commands will activate the gaitutils enviroment whenever you open git bash
 
 # Known issues
 
-The options cannot contain extended characters (i.e. outside of the ASCII set). The reason is that they are parsed using the `ast` module which cannot be easily be told to produce Unicode (https://bugs.python.org/issue35777). This will probably be fixed only when moving to Python 3.
+The options cannot contain extended characters (i.e. outside of the ASCII set). The reason is that they are parsed using the `ast` module which cannot be easily be made to produce Unicode (https://bugs.python.org/issue35777). This will probably be fixed only when moving to Python 3.
 
 
 
