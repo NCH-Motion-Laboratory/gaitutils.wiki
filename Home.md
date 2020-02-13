@@ -74,9 +74,9 @@ The autoprocessing functionality is intended for processing of dynamic trials in
 * run dynamic model(s)
 * write trial info (processing results) into Eclipse, e.g. Description or Notes field
 
-You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
+You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label gap fill (if necessary) and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any subsequent modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
 
-NOTE: pipelines with multiple operations may cause Nexus to occasionally crash. If you experience this, break your preprocessing pipeline into several smaller pipelines and specify them in the gaitutils configuration instead.
+NOTE: it has been found out that long pipelines with multiple operations may cause Nexus to occasionally crash. If you experience this, break your preprocessing pipeline into a set of several smaller pipelines and specify those in the gaitutils configuration instead (see Options/Autoprocessing).
 
 In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
 
@@ -192,7 +192,7 @@ Occassionally it may be beneficial or necessary to upgrade the dependencies as w
 
     conda env remove -n gaitutils
 
-and reinstall.
+and reinstall via `conda env create -f environment.yml`
 
 ## Activating the environment automatically - bash-style shells
 
