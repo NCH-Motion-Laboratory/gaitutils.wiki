@@ -113,10 +113,9 @@ Extracting Plug-in Gait outputs:
 
 These will give frame-based data for the whole trial. `t` gives the frame number and has length equal to the data. To get data normalized to the first gait cycle, do:
 
-    tr.set_norm_cycle(0)
-    t, mdata = tr.get_model_data('LPelvisAnglesX')
+    t, mdata = tr.get_model_data('LPelvisAnglesX', 0)
 
-Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0..100%.
+Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0..100% and `mdata` is the normalized LPelvisAnglesX variable.
 
 `get_cycles` can be used to get a specific gait cycle. For example, to normalize to first cycle with right context and forceplate contact, do:
 
@@ -126,7 +125,7 @@ Note that cycle numbering is 0-based. Now `t` is the percentage of gait cycle 0.
 
 ## Example: plotting data
 
-This example plots lower body kinematics and kinetics from two c3d files using the matplotlib backend.
+The plotter supports a number of predefined layouts such as Plug-in Gait lower body kinematics. It handles normalization of data etc. This example plots lower body kinematics and kinetics from two c3d files using the matplotlib backend.
 
     from gaitutils.viz import plots, show_fig
 
