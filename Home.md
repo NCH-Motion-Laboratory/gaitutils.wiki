@@ -1,6 +1,6 @@
 # Gaitutils
 
-Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files (requires the btk package). Note that it is still under heavy development.
+Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files. Note that it is still under heavy development.
 
 This is a 'quick start' guide to help with installation and use of the graphical interface. The Python API is not comprehensively documented but may be in the future, especially if I get requests for that.
 
@@ -8,13 +8,13 @@ This is a 'quick start' guide to help with installation and use of the graphical
 
 ## Python
 
-[Anaconda](https://www.anaconda.com/distribution/#download-section) is the recommended distribution. Alternatively you can use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for a smaller download. You can install either 32-bit or 64-bit version. The Python version does not matter either. The correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea. Currently, a Python 2.7 environment will be installed for gaitutils, mostly because Vicon Nexus still supports Python 2 only.
+[Anaconda](https://www.anaconda.com/distribution/#download-section) is the recommended distribution. Alternatively you can use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for a smaller download. The Python version does not matter, since the correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea. Currently, a Python 2.7 environment will be installed for gaitutils, mostly because Vicon Nexus still supports Python 2 only. For minimum hassle, use a 64-bit version of Python.
 
 ## Installation via environment file
 
 Conda supports a feature called environments. Each enviroment can have its own Python version and a set of packages.
 
-Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment (except btk). If you want to install the packages manually, see the Appendix instead.
+Gaitutils comes with a conda enviroment file that allows you to conveniently install all required packages into an environment. If you want to install the packages manually, see the Appendix instead.
 
 Open Anaconda Prompt from Windows menu. Download the environment specification by giving the command:
 
@@ -46,13 +46,6 @@ In the activated environment, type
 
 An icon should appear on your desktop, which will start the menu in the correct environment.
 
-## Installing btk
-
-If you want to be able to read c3d files directly, you need to install the btk Python bindings. For use with Nexus only, this step is not necessary.
-
-Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. Choose the 32- or 64-bit version according to which Conda version you installed.
-
-The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
 # Using the graphical menu
 
@@ -201,6 +194,12 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
     conda activate gaitutils
 
 These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
+
+## Installing btk
+
+gaitutils needs the btk package to read c3d files. A 64-bit version for Python 2.7 is bundled. If you prefer to run 32-bit Python, you need to install btk yourself.
+
+Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
 # Known issues
 
