@@ -1,3 +1,8 @@
+# News
+
+20.4.2020: No need to install btk separately anymore - everything should just work, as long as you install on a 64-bit version of Python 2.7.
+
+
 # Gaitutils
 
 Gaitutils can be used to extract, process and visualize gait data (raw data, model outputs, EMG data). It supports reading data from Vicon Nexus or directly from c3d files. Note that it is still under heavy development.
