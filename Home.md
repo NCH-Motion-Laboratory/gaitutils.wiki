@@ -1,6 +1,6 @@
 # News
 
-20.4.2020: No need to install btk separately anymore - everything should just work, as long as you install on a 64-bit version of Python 2.7.
+**20.4.2020:** No need to install btk separately anymore - everything should just work, as long as you install on a 64-bit version of Python 2.7.
 
 
 # Gaitutils
