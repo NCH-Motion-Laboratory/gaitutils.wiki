@@ -56,11 +56,15 @@ An icon should appear on your desktop, which will start the menu in the correct 
 
 ## Plotting trials
 
-The graphical interface allows plotting of trials from running Vicon Nexus instance. You can plot either the current trial or 'tagged' trials from the current session. Tags refer to specific strings in the Eclipse database. By default, the tags are searched for in Eclipse 'Notes' and 'Description' fields (this can be configured). The default tags are E1, E2, E3, E4, T1, T2, T3, T4. You can change the tags in the config (see below).
+The graphical interface allows plotting of trials from c3d files or a running Vicon Nexus instance. Click "Add session..." to add either tagged trials or all trials from a given session. Alternatively, "Add C3D files..." can be used to load C3D files via the OS file dialog.
 
-The layout defines the variables to plot. Some common layouts such as Plug-in Gait come predefined with the software. You can also define your own layouts.
+The plot layout defines the variables to plot. Some common layouts such as Plug-in Gait come predefined with the software. You can also define your own layouts in the config (see below).
 
-Two different plotting backends are currently supported: plotly and matplotlib. The Plotly backend creates interactive plots in a web browser. The matplotlib package creates static plots that may be more useful for hardcopies.
+Two different plotting backends are currently supported: plotly and matplotlib. The Plotly backend creates interactive plots in a web browser and is somewhat more polished. The matplotlib package creates static plots that may be more useful for hardcopies (e.g. PDF reports).
+
+## Tagging trials
+
+In gaitutils, the trials of interest are marked by tagging. This means that you mark the Eclipse Notes or Description fields of the desired trials with specific strings. The default tag strings are "E1", "E2", "E3", "E4", "T1", "T2", "T3", "T4", but this can be changed the tags in the config (see below).
 
 ## Autoprocessing
 
@@ -79,6 +83,10 @@ NOTE: it has been found out that long pipelines with multiple operations may occ
 In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling will work for dynamic trials. Start up the gaitutils menu. Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
 
 You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
+
+## Report creation
+
+The package includes simple PDF and web-based (interactive) gait reports. These can be created from the Reports menu. The report functionality requires tagging the trials of interest (see above). The tagged trials will be included into the report. Note that the reports are currently a bit specific to the Helsinki gait lab.
 
 # Using the package API in your own scripts
 
