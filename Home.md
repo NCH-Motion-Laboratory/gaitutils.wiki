@@ -72,11 +72,11 @@ The autoprocessing functionality is intended for processing of dynamic trials in
 * run dynamic model(s)
 * write trial info (processing results) into Eclipse, e.g. Description or Notes field
 
-You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". The first should yield filtered marker trajectories, i.e. it should perform reconstruct, label gap fill (if necessary) and filter operations. You may also want to filter analog (forceplate) data. The "Dynamic model" pipeline should run any subsequent modelling operations, e.g. Plug-in Gait. Save operations are not needed in either pipeline.
+You should first create two pipelines in Nexus, called "Preprocessing" and "Dynamic model". (These are default names for the preprocessing and model pipelines, but this can be configured). The preprocessing pipeline should yield filtered marker trajectories, i.e. it should perform reconstruct, label gap fill (if necessary) and filter operations. You may also want to filter analog (forceplate) data. The modeling pipeline should run any subsequent modeling operations, e.g. Plug-in Gait. Note that save operations are not needed in either pipeline (and they will unnecessarily slow down the processing).
 
-NOTE: it has been found out that long pipelines with multiple operations may cause Nexus to occasionally crash. If you experience this, break your preprocessing pipeline into a set of several smaller pipelines and specify those in the gaitutils configuration instead (see Options/Autoprocessing).
+NOTE: it has been found out that long pipelines with multiple operations may occasionally cause Nexus to crash. If you experience this, break your preprocessing pipeline into a set of several smaller pipelines and specify those in the configuration instead (see Options/Autoprocessing).
 
-In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling works for dynamic trials. Start up the gaitutils menu (see below). Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
+In Nexus Data management window, browse to the session you want to process. Make sure the static trial has been processed so that labeling will work for dynamic trials. Start up the gaitutils menu. Select "Autoprocess session" or "Autoprocess single trial". The event detection is more accurate when processing the whole session, since it uses session level statistics.
 
 You can improve the accuracy of forceplate detection by including foot lengths into your subject info (labeling skeleton template). In Nexus, click on the subject and select "Add parameter..." Add parameters called RightFootLen and LeftFootLen with the unit set as mm. Empty out all parameters and save the labeling skeleton as a new template. When taking subject measurements, measure the maximum length of the foot (or shoe) from heel to toe.
 
@@ -144,9 +144,9 @@ If you want to plot normal data for Plug-in Gait variables, edit `normaldata_fil
 
 ## [emg]
 
-Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified except by name. This setting does not affect reading c3d files.
+Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified, except by name. This setting does not affect reading c3d files.
 
-`channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'. In case of duplicate names, there is a warning and the shortest matching name will be picked.
+`channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'. In case of conflicting names, a warning will be given and the shortest matching name will be picked.
 
 ## [plot]
 
@@ -174,7 +174,9 @@ Layouts defines the predetermined plotting layouts. Defaults include layouts suc
                       ['KneeAnglesX', 'KneeAnglesY', 'KneeAnglesZ'],
                       ['AnkleAnglesX', 'FootProgressAnglesZ', 'AnkleAnglesZ']]
 
-This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts. The variables can include any PiG variables and EMG channels.
+This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts.
+
+Currently, reading data from the following models is supported: Plug-in Gait upper and lower body, CGM2, Oxford foot model, muscle length. The variable names are not yet documented here, but see `models.py` for details.
 
 
 # Appendix
