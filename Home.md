@@ -220,6 +220,4 @@ Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. 
 
 The options cannot contain extended characters (i.e. outside of the ASCII set). The reason is that they are parsed using the `ast` module which cannot be easily be made to produce Unicode (https://bugs.python.org/issue35777). This will probably be fixed only when moving to Python 3.
 
-
-
-
+If you create new layouts in `gaitutils.cfg`, you need to restart `gaitmenu`. The layouts config tab cannot handle loading new layouts yet.
