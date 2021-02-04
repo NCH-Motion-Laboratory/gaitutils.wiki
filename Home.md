@@ -64,7 +64,7 @@ Two different plotting backends are currently supported: plotly and matplotlib. 
 
 ## Tagging trials
 
-In gaitutils, the trials of interest are marked by tagging. This means that you mark the Eclipse Notes or Description fields of the desired trials with specific strings. The default tag strings are "E1", "E2", "E3", "E4", "T1", "T2", "T3", "T4", but this can be changed the tags in the config (see below).
+In gaitutils, the trials of interest are marked by tagging. This means that you mark the Eclipse Notes or Description fields of the desired trials with specific strings. The default tag strings are "E1", "E2", "E3", "E4", "T1", "T2", "T3", "T4", but this can be changed in the config (see below).
 
 ## Autoprocessing
 
