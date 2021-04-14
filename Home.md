@@ -1,7 +1,6 @@
 # News
 
-**20.4.2020:** No need to install btk separately any more - everything should just work, as long as you install on a 64-bit version of Python 2.7.
-
+**14.4.2021**: gaitutils now supports Python 3.6+ only. You also need Nexus 2.12. If you still need Python 2 support, check out the py2 branch (will not be actively maintained).
 
 # Overview
 
@@ -13,7 +12,7 @@ This is a 'quick start' guide to help with installation and use of the graphical
 
 ## Python
 
-[Anaconda](https://www.anaconda.com/distribution/#download-section) is the recommended distribution. Alternatively you can use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for a smaller download. The Python version (2.7 or 3.x) does not matter, since the correct Python version is automatically installed via the environment (see below). However using a reasonably recent Anaconda version is a good idea. Also, the installation is easiest if you use a 64-bit Python environment (amd64). Currently, a Python 2.7 environment will be installed for gaitutils, mostly because Vicon Nexus still supports Python 2 only. 
+[Anaconda](https://www.anaconda.com/distribution/#download-section) is the recommended distribution. Alternatively you can use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for a smaller download. It's recommended to install a 64-bit version with Python 3.6 or newer.
 
 ## Installation via environment file
 
@@ -210,14 +209,12 @@ Create a file called `.bashrc` in your home directory. Put the following lines t
 
 These commands will activate the gaitutils enviroment whenever you open git bash. Change `c/Anaconda2` to your Anaconda install directory. `c` is the drive letter.
 
-## Installing btk
+## Installing btk (for legacy Python 2 versions only)
 
 gaitutils needs the btk package to read c3d files. A 64-bit version for Python 2.7 is bundled. If you prefer to run 32-bit Python, you need to install btk yourself.
 
 Download and run the installer from https://pypi.python.org/pypi/btk/0.3#files. The btk installer always puts the package into the conda root environment. Thus, after installation you need to copy the folder `C:\Anaconda2\Lib\site-packages\btk` into `C:\Anaconda2\envs\gaitutils\Lib\site-packages\btk` (modify paths depending on where you installed Anaconda)
 
 # Known issues
-
-The options cannot contain extended characters (i.e. outside of the ASCII set). The reason is that they are parsed using the `ast` module which cannot be easily be made to produce Unicode (https://bugs.python.org/issue35777). This will probably be fixed only when moving to Python 3.
 
 If you create new layouts in `gaitutils.cfg`, you need to restart `gaitmenu`. The layouts config tab cannot handle loading new layouts yet.
