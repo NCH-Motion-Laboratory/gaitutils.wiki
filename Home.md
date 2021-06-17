@@ -36,7 +36,7 @@ This will activate the environment for the current session only. For instruction
 
 ## Install viconnexusapi
 
-To use gaitutils with Vicon Nexus, you need to install the `viconnexusapi` package that comes with Nexus. After activating the environment as above, give the following commands:
+To use gaitutils with Vicon Nexus (version 2.12 and above), you need to install the `viconnexusapi` package that comes with Nexus. After activating the environment as above, give the following commands:
 
     C:\>cd "C:\Program Files (x86)\Vicon\Nexus2.12\SDK\Win64\Python"
     pip install ./viconnexusapi
