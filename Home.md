@@ -32,7 +32,15 @@ To activate the environment in Anaconda Prompt, type
 
     conda activate gaitutils
 
-This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. However, you may not need to use the shell
+This will activate the environment for the current session only. For instructions on how to activate it every time you open the shell, see the Appendix. 
+
+## Install viconnexusapi
+
+To use gaitutils with Vicon Nexus, you need to install the `viconnexusapi` package that comes with Nexus. After activating the environment as above, give the following commands:
+
+    C:\>cd "C:\Program Files (x86)\Vicon\Nexus2.12\SDK\Win64\Python"
+    pip install ./viconnexusapi
+    
 
 ## Starting the menu
 
