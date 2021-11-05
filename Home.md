@@ -40,7 +40,8 @@ To use gaitutils with Vicon Nexus (version 2.12 and above), you need to install 
 
     cd "C:\Program Files (x86)\Vicon\Nexus2.12\SDK\Win64\Python"
     pip install ./viconnexusapi
-    
+
+NB: for some reason, this may require administrator privileges. If the above fails, start the Anaconda Prompt as administrator.
 
 ## Starting the menu
 
@@ -57,7 +58,6 @@ In the activated environment, type
     gaitmenu_make_shortcut
 
 An icon should appear on your desktop, which will start the menu in the correct environment.
-
 
 # Using the graphical menu
 
