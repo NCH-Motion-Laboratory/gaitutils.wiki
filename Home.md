@@ -110,7 +110,7 @@ Loading the trial into Python:
     from gaitutils import trial
 
     tr = trial.nexus_trial()
-    print tr
+    print(tr)
 
 Result:
 
@@ -124,7 +124,7 @@ Extracting Plug-in Gait outputs:
 
     t, mdata = tr.get_model_data('LPelvisAnglesX')
 
-These will give frame-based data for the whole trial. `t` gives the frame number and has length equal to the data. To get data normalized to the first gait cycle, do:
+These will give frame-based data for the whole trial. `t` gives the frame numbers and has length equal to the number of frames in the data. To get data normalized to the first gait cycle, do:
 
     t, mdata = tr.get_model_data('LPelvisAnglesX', 0)
 
@@ -159,7 +159,7 @@ If you want to plot normal data for Plug-in Gait variables, edit `normaldata_fil
 
 ## [emg]
 
-Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified, except by name. This setting does not affect the reading of c3d files. All EMG channels from all devices are always read from c3d files (they cannot be identified by device).
+Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified, except by name. This setting does not affect the reading of c3d files. 
 
 Any EMG channel can be read via the API without further configuration, e.g.:
 
