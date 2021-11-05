@@ -172,14 +172,15 @@ To plot, you also need to specify a plotting layout containing some of the EMG c
 
 ## [plot]
 
-`default_model_cycles` and  `default_emg_cycles` specify which gait cycles to plot. The options are
+Usually, the plotted data is normalized to gait cycles. `default_model_cycles` and  `default_emg_cycles` specify which gait cycles to plot. The options are:
 
 * `'all'`: plot all gait cycles
 * `'forceplate'`: plot all cycles that begin on valid forceplate contact
-* `'1st_forceplate'`: plot first forceplate cycle
 * `0`: plot first cycle (NOTE: explicit cycle numbering is zero-based!)
-* A list, e.g. `'[0,1,2]'`: plots first to third cycles
+* A list, e.g. `'[0,1,2]'`: plot three first cycles
 * A tuple, e.g. `(forceplate, 0)`: plot forceplate cycles, or if there are none, first gait cycle
+
+The setting `max_cycles` indicates the maximum number of cycles to plot for each variable. For example, you may only want to plot one EMG cycle, since overlaying several cycles EMG data tends to look confusing. Set to `None` to plot all available cycles.
 
 ## [autoproc]
 
