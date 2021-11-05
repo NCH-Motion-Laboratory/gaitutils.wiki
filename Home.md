@@ -159,9 +159,16 @@ If you want to plot normal data for Plug-in Gait variables, edit `normaldata_fil
 
 ## [emg]
 
-Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified, except by name. This setting does not affect reading c3d files.
+Set `devname` to name of your EMG device shown in Nexus (for example 'Myon EMG'). When reading data from Nexus, analog devices cannot be reliably identified, except by name. This setting does not affect the reading of c3d files. All EMG channels from all devices are always read from c3d files (they cannot be identified by device).
 
-`channel_labels` has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the descriptions as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'. In case of conflicting names, a warning will be given and the shortest matching name will be picked.
+Any EMG channel can be read via the API without further configuration, e.g.:
+
+    tr = gaitutils.trial.nexus_trial()
+    tr.get_emg_data('some_channel_name')
+
+If you want to plot EMG channels, you need to include them in `channel_labels` in the EMG configuration section. The `channel_labels` dictionary has the following structure: `{'ch1': 'EMG channel 1', 'ch2': 'EMG channel 2', ...}` Edit `ch1`, `ch2` etc. to match your EMG channel names (as shown in Nexus). Edit the corresponding channel labels as you desire. Partial matches for channel names are sufficient, e.g. if you have a channel named 'RGas14' in Nexus you can specify the name as 'RGas'. In case of conflicting names, a warning will be given and the shortest matching name will be picked.
+
+To plot, you also need to specify a plotting layout containing some of the EMG channel names. See the layout section below.
 
 ## [plot]
 
@@ -192,7 +199,6 @@ Layouts defines the predetermined plotting layouts. Defaults include layouts suc
 This would be 4 rows and 3 columns of PiG variables. Rows are inside the inner brackets, separated by commas. You can add your own layouts.
 
 Currently, reading data from the following models is supported: Plug-in Gait upper and lower body, CGM2, Oxford foot model, muscle length. The variable names are not yet documented here, but see `models.py` for details.
-
 
 # Appendix
 
